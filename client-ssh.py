@@ -1,8 +1,9 @@
 import paramiko
+import getpass
 
-host = "192.168.15.112"
-user = "kali"
-passwd = "kali"
+host = input("Target IP: ")
+user = input("Username: ")
+passwd = getpass.getpass("Password: ")
 
 client = paramiko.SSHClient()
 client.set_missing_host_key_policy(paramiko.AutoAddPolicy())
